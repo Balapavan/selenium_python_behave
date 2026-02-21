@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite time="168.36812448501587" tests='2' skipped='0'
+name="Amazon_Search" failures='0' errors='0'><testcase time="70.65791416168213" name="Verify_Search_--_@1.2_" status="passed"
+         classname="Verify_Amazon_Search" >
+            <system-out>
+            <![CDATA[
+            @scenario.begin
+                @smoke
+                scenario: verify search -- @1.2 
+                given Open Amazon page "https://www.amazon.in/All-Shopping/s?k=All+Shopping" ... passed in 39.25s 
+e                when Enter "Laptop" product in search ... passed in 15.39s 
+                then identify the list of products ... passed in 16.02s 
+@scenario.end
+            ----------------------------------------------------------------------------------------------------
+            ]]>
+            </system-out>
+        </testcase><testcase time="97.71021032333374" name="Verify_Search_--_@1.1_" status="passed"
+         classname="Verify_Amazon_Search" >
+            <system-out>
+            <![CDATA[
+            @scenario.begin
+                @smoke
+                scenario: verify search -- @1.1 
+                given Open Amazon page "https://www.amazon.in/All-Shopping/s?k=All+Shopping" ... passed in 17.26s 
+e                when Enter "Mobile" product in search ... passed in 64.41s 
+                then identify the list of products ... passed in 16.04s 
+@scenario.end
+            ----------------------------------------------------------------------------------------------------
+            ]]>
+            </system-out>
+        </testcase></testsuite>

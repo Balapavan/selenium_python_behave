@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite time="35.66719365119934" tests='2' skipped='0'
+name="Behave_Home_Page" failures='0' errors='0'><testcase time="27.118884801864624" name="Verify_Search_Results_--_@1.1_" status="passed"
+         classname="Open_Behave_Home_Page" >
+            <system-out>
+            <![CDATA[
+            @scenario.begin
+                @smoke   @allure.label.owner:Pavan
+                scenario: Verify Search Results -- @1.1 
+                given open the browser ... passed in 0.09314s 
+                when I navigate to "https://behave.readthedocs.io/en/latest/" ... passed in 22.34s 
+e                then Enter this value in search "before_all" ... passed in 4.689s 
+@scenario.end
+            ----------------------------------------------------------------------------------------------------
+            ]]>
+            </system-out>
+        </testcase><testcase time="8.548308849334717" name="Verify_Search_Results_--_@1.2_" status="passed"
+         classname="Open_Behave_Home_Page" >
+            <system-out>
+            <![CDATA[
+            @scenario.begin
+                @smoke   @allure.label.owner:Pavan
+                scenario: Verify Search Results -- @1.2 
+                given open the browser ... passed in 0.003081s 
+                when I navigate to "https://behave.readthedocs.io/en/latest/" ... passed in 8.055s 
+e                then Enter this value in search "after_All" ... passed in 0.4903s 
+@scenario.end
+            ----------------------------------------------------------------------------------------------------
+            ]]>
+            </system-out>
+        </testcase></testsuite>

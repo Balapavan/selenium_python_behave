@@ -1,0 +1,20 @@
+# Core BDD framework (Cucumber equivalent in Python)
+behave==1.2.6
+
+# Allure Behave adapter for reporting
+allure-behave==2.13.5
+
+# Selenium for browser automation (optional, remove if not needed)
+selenium==4.18.1
+
+# WebDriver Manager for automatic driver downloads (optional)
+webdriver-manager==4.0.1
+
+# For parsing environment variables in configs
+python-dotenv==1.0.1
+
+# For better assertions
+pytest==8.0.0
+
+# Optional: Requests library for API testing
+requests==2.31.0
